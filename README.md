@@ -1,41 +1,49 @@
-<h1 align="center">Hi 👋, I'm Gérard SOKPETIN</h1>
-<p align="center">Actuarial Analyst passionate about Data Science, Risk Modelling, Insurance, and Finance</p>
-<hr>
+<h1>Gérard Sokpetin</h1>
 
-<table>
-<tr>
-<td width="60%" valign="top">
+<p><strong>Actuarial Science · Data Science · Risk</strong></p>
 
-<p>🌐 All of my projects are available at <a href="https://tgerardsokpetin.github.io">tgerardsokpetin.github.io</a></p>
-
-<p>📫 How to reach me: <a href="mailto:gerard.sokpetin@imsp-uac.org">gerard.sokpetin@imsp-uac.org</a></p>
-
-<p>💼 Connect with me on <a href="https://www.linkedin.com/in/gerard-sokpetin">LinkedIn</a></p>
-
-<br>
-
-<h3>Connect with me:</h3>
-<p>
-  <a href="https://www.linkedin.com/in/gerard-sokpetin" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
-  </a>
-</p>
-
-<h3>Languages and Tools:</h3>
-<p>
-  <img src="https://skillicons.dev/icons?i=python,r,mysql,postgresql,git,github,vscode,tensorflow" alt="Tools" />
-</p>
+<p>Actuarial analyst and data scientist based in France. I build statistical and machine learning models for insurance and finance, from data preparation to production deployment and model monitoring.</p>
 
 <p>
-  <img src="https://img.shields.io/badge/SAS-1E4C9A?style=for-the-badge&logo=sas&logoColor=white" alt="SAS" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/Dataiku-00B8D9?style=for-the-badge&logo=dataiku&logoColor=white" alt="Dataiku" />
+  <a href="https://tgerardsokpetin.github.io"><img src="https://img.shields.io/badge/Portfolio-tgerardsokpetin.github.io-0A2540?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gerard-sokpetin"><img src="https://img.shields.io/badge/LinkedIn-gerard--sokpetin-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:tagnongerard.sokpetin@gmail.com"><img src="https://img.shields.io/badge/Email-tagnongerard.sokpetin%40gmail.com-555555?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-</td>
-<td width="40%" align="center" valign="middle">
-  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Professional workspace animation" width="320" />
-</td>
-</tr>
-</table>
+---
+
+### Focus areas
+
+- **Actuarial modelling**: mortality tables, risk segmentation, Solvency II and IFRS 17 indicators
+- **Applied machine learning**: scoring, fraud detection, pricing
+- **MLOps**: FastAPI services, Docker, GitHub Actions CI/CD, DVC versioning, drift detection with Evidently
+- **Reporting**: Power BI dashboards, decision-oriented analysis
+
+### Featured projects
+
+| Project | Business problem | Stack |
+|---|---|---|
+| [**fraude-drift-monitoring**](https://github.com/TGerardSOKPETIN/fraude-drift-monitoring) | Real-time bank fraud scoring with production drift monitoring and alerting | Python, LightGBM, FastAPI, Docker, DVC, Evidently, GitHub Actions |
+| [**house-price-prediction**](https://github.com/TGerardSOKPETIN/house-price-prediction) | Sale price estimation to support a real estate agency's pricing strategy (cross-validated R² of 0.98) | Python, pandas, scikit-learn |
+| [**Portfolio**](https://tgerardsokpetin.github.io) | Actuarial studies (mortality, retirement savings portfolio) and data science case studies | HTML, CSS |
+
+### Background
+
+- **Crédit Agricole Assurances Solutions**, Life Actuarial Department: modelling on a 10M+ row portfolio (Python, SAS, Random Forest, XGBoost)
+- **Education**: MSc Applied Statistics and Probability (IMSP) · MSc Banking, Finance and Insurance, Risk track (Université Sorbonne Paris Nord) · MSc Big Data & Business Intelligence · Master's in Actuarial Science at CNAM (in progress)
+- **Certifications**: DataCamp Data Scientist Associate · DataCamp AI Engineer for Data Scientists · AMF · Dataiku
+
+### Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS-1E4C9A?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=flat-square&logo=dvc&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=flat-square)
