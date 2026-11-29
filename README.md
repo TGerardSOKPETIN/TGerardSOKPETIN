@@ -1,6 +1,4 @@
-<h1>Gérard Sokpetin</h1>
-
-<p><strong>Actuarial Science · Data Science · Risk</strong></p>
+<img src="./assets/banner.svg" alt="Gérard Sokpetin, Actuarial Science, Data Science, Risk" width="100%">
 
 <p>Actuarial analyst and data scientist based in France. I build statistical and machine learning models for insurance and finance, from data preparation to production deployment and model monitoring.</p>
 
